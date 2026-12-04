@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" alt="ni / developedbyni" width="100%" />
+<img src="./assets/banner.svg?v=2" alt="ni / developedbyni" width="100%" />
 
 <br />
 
@@ -11,11 +11,11 @@ hey, i'm ni. i build web stuff, python automation, small browser games, and ops/
 
 ### projects
 
-| project | what it is | stack | live |
+| project | what it is | stack | link |
 | :--- | :--- | :--- | :--- |
-| **[bullwhip](https://github.com/developedbyni/bullwhip)** | 4-tier supply chain digital twin & MIS bullwhip simulator | `ts` `python` `sql` `r` | [demo ↗](https://bullwhip.developedbyni.workers.dev) |
-| **[queueops](https://github.com/developedbyni/queueops)** | ticket sla tracker, bottleneck cli & six sigma metrics dashboard | `python` `sqlite` | local cli |
-| **[xxyyzzgamestudio](https://github.com/developedbyni/xxyyzzgamestudio)** | browser game storefront synced with github (home of helldrip) | `react` `ts` `workers` | [play ↗](https://xxyyzzgamestudio.developedbyni.workers.dev) |
+| **[bullwhip](https://github.com/developedbyni/bullwhip)** | 4-tier supply chain digital twin & MIS bullwhip simulator | `ts` `python` `sql` `r` | [demo](https://bullwhip.developedbyni.workers.dev) |
+| **[queueops](https://github.com/developedbyni/queueops)** | ticket sla tracker, bottleneck cli & six sigma metrics dashboard | `python` `sqlite` | cli |
+| **[xxyyzzgamestudio](https://github.com/developedbyni/xxyyzzgamestudio)** | browser game storefront synced with github (home of helldrip) | `react` `ts` `workers` | [play](https://xxyyzzgamestudio.developedbyni.workers.dev) |
 
 ### tech stack
 
