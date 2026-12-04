@@ -10,8 +10,9 @@ hey, i'm ni. i build web stuff, python automation, and small data/ops tools. i a
 
 ### projects
 
-- **[xxyyzzgamestudio](https://github.com/developedbyni/xxyyzzgamestudio)** / browser game storefront synced with github and hosted on cloudflare workers ([live site](https://xxyyzzgamestudio.developedbyni.workers.dev))
+- **[bullwhip](https://github.com/developedbyni/bullwhip)** / 4-tier supply chain digital twin & MIS bullwhip simulator in typescript, python, sql, and r ([live demo](https://bullwhip.developedbyni.workers.dev))
 - **[queueops](https://github.com/developedbyni/queueops)** / python + sqlite cli and dashboard for ticket sla tracking, bottlenecks, and six sigma metrics
+- **[xxyyzzgamestudio](https://github.com/developedbyni/xxyyzzgamestudio)** / browser game storefront synced with github and hosted on cloudflare workers ([live site](https://xxyyzzgamestudio.developedbyni.workers.dev))
 
 <br />
 
