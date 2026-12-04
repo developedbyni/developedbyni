@@ -1,83 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Ni — @developedbyni | Data, Automation &amp; Web Engineering">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ni / developedbyni">
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F17" />
-      <stop offset="100%" stop-color="#111827" />
+    <linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141518" />
+      <stop offset="55%" stop-color="#18191D" />
+      <stop offset="100%" stop-color="#15171B" />
     </linearGradient>
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.95" />
-      <stop offset="60%" stop-color="#60A5FA" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45" />
+    <radialGradient id="glow-left" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#A7B99E" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#A7B99E" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-right" cx="84%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#9BA8C2" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#9BA8C2" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#E8E3D9" fill-opacity="0.11" />
     </pattern>
   </defs>
 
-  <!-- Base Container -->
-  <rect x="0.5" y="0.5" width="1279" height="319" rx="16" fill="url(#bg-grad)" stroke="#1E293B" stroke-width="1" />
-  <rect x="1" y="1" width="1278" height="318" rx="15" fill="url(#grid)" />
+  <!-- Soft outer frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="24" fill="url(#base)" stroke="#2A2C33" stroke-width="1.2" />
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="url(#glow-left)" />
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="url(#glow-right)" />
+  <rect x="16" y="16" width="1168" height="288" rx="16" fill="url(#dots)" stroke="#E8E3D9" stroke-opacity="0.09" stroke-width="1" />
 
-  <!-- Top Accent Hairline -->
-  <rect x="64" y="48" width="180" height="2" rx="1" fill="url(#accent-line)" />
+  <!-- Subtle editorial corner notes -->
+  <text x="54" y="54" fill="#8C8B87" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="2.2">ARCHIVE / 01</text>
+  <text x="1146" y="54" text-anchor="end" fill="#8C8B87" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="2.2">@DEVELOPEDBYNI</text>
 
-  <!-- Left Geometric Monogram Emblem -->
-  <g transform="translate(64, 88)">
-    <rect x="0" y="0" width="112" height="112" rx="14" fill="#0F172A" stroke="#263348" stroke-width="1.5" />
-    <path d="M 32 80 L 32 32 L 72 80 L 72 32" fill="none" stroke="#F8FAFC" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
-    <line x1="84" y1="48" x2="84" y2="80" stroke="#60A5FA" stroke-width="4.5" stroke-linecap="round" />
-    <circle cx="84" cy="34" r="3.5" fill="#3B82F6" />
-  </g>
+  <!-- Delicate 4-point sparkle accents -->
+  <path d="M 188 124 Q 188 134 198 134 Q 188 134 188 144 Q 188 134 178 134 Q 188 134 188 124 Z" fill="#E8E3D9" fill-opacity="0.55" />
+  <path d="M 1018 170 Q 1018 178 1026 178 Q 1018 178 1018 186 Q 1018 178 1010 178 Q 1018 178 1018 170 Z" fill="#A7B99E" fill-opacity="0.65" />
+  <circle cx="212" cy="146" r="2" fill="#9BA8C2" fill-opacity="0.55" />
+  <circle cx="994" cy="162" r="2" fill="#E8E3D9" fill-opacity="0.35" />
 
-  <!-- Title & Copy -->
-  <g transform="translate(208, 98)">
-    <text x="0" y="0" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" letter-spacing="3.2">@DEVELOPEDBYNI</text>
-    <text x="0" y="52" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">Ni</text>
-    <text x="0" y="88" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Data &amp; Automation · Web Engineering · Operations Systems</text>
+  <!-- Center soft editorial typography -->
+  <text x="600" y="148" text-anchor="middle" fill="#EFEBE2" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="66" letter-spacing="1.5">ni.</text>
+  <text x="600" y="190" text-anchor="middle" fill="#A8A7A3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" letter-spacing="1.8">web apps  ·  python &amp; sql  ·  small systems</text>
 
-    <!-- Minimal Metadata Pills -->
-    <g transform="translate(0, 112)">
-      <rect x="0" y="0" width="120" height="28" rx="6" fill="#131D2E" stroke="#25344D" stroke-width="1" />
-      <text x="60" y="18" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="0.8">PYTHON + SQL</text>
+  <!-- Minimal soft hairline divider -->
+  <line x1="510" y1="218" x2="690" y2="218" stroke="#E8E3D9" stroke-opacity="0.16" stroke-width="1" />
 
-      <rect x="132" y="0" width="124" height="28" rx="6" fill="#131D2E" stroke="#25344D" stroke-width="1" />
-      <text x="194" y="18" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="0.8">REACT + TS</text>
+  <!-- Minimal tag pills -->
+  <g transform="translate(362, 236)">
+    <rect x="0" y="0" width="108" height="28" rx="14" fill="#1E2126" stroke="#31363E" stroke-width="1" />
+    <text x="54" y="18" text-anchor="middle" fill="#D8D4CB" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.1">python</text>
 
-      <rect x="268" y="0" width="126" height="28" rx="6" fill="#131D2E" stroke="#25344D" stroke-width="1" />
-      <text x="331" y="18" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="0.8">CLOUDFLARE</text>
+    <rect x="122" y="0" width="90" height="28" rx="14" fill="#1E2126" stroke="#31363E" stroke-width="1" />
+    <text x="167" y="18" text-anchor="middle" fill="#D8D4CB" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.1">sql</text>
 
-      <rect x="406" y="0" width="136" height="28" rx="6" fill="#131D2E" stroke="#25344D" stroke-width="1" />
-      <text x="474" y="18" text-anchor="middle" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="0.8">LEAN SIX SIGMA</text>
-    </g>
-  </g>
+    <rect x="226" y="0" width="124" height="28" rx="14" fill="#1E2126" stroke="#31363E" stroke-width="1" />
+    <text x="288" y="18" text-anchor="middle" fill="#A7B99E" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.1">typescript</text>
 
-  <!-- Right Minimalist System Overview Card -->
-  <g transform="translate(900, 52)">
-    <rect x="0" y="0" width="316" height="216" rx="12" fill="#0D1320" stroke="#243044" stroke-width="1.2" />
-    <line x1="0" y1="34" x2="316" y2="34" stroke="#1E293B" stroke-width="1" />
-    <circle cx="20" cy="17" r="3.5" fill="#334155" />
-    <circle cx="33" cy="17" r="3.5" fill="#334155" />
-    <circle cx="46" cy="17" r="3.5" fill="#3B82F6" />
-    <text x="296" y="21" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" letter-spacing="1">SYSTEMS // OVERVIEW</text>
-
-    <!-- Key-Value Spec Rows -->
-    <g font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11">
-      <text x="20" y="64" fill="#64748B">FOCUS</text>
-      <text x="296" y="64" text-anchor="end" fill="#E2E8F0">AUTOMATION · WEB · OPS</text>
-      <line x1="20" y1="76" x2="296" y2="76" stroke="#162033" stroke-width="1" />
-
-      <text x="20" y="98" fill="#64748B">RUNTIME</text>
-      <text x="296" y="98" text-anchor="end" fill="#E2E8F0">CLOUDFLARE · NODE · PY</text>
-      <line x1="20" y1="110" x2="296" y2="110" stroke="#162033" stroke-width="1" />
-
-      <text x="20" y="132" fill="#64748B">PROCESS</text>
-      <text x="296" y="132" text-anchor="end" fill="#E2E8F0">LSSWB · MIS · OPS MGMT</text>
-      <line x1="20" y1="144" x2="296" y2="144" stroke="#162033" stroke-width="1" />
-    </g>
-
-    <!-- Bottom Status Strip -->
-    <rect x="20" y="168" width="276" height="30" rx="6" fill="#111827" stroke="#1E293B" stroke-width="1" />
-    <circle cx="36" cy="183" r="4" fill="#22C55E" />
-    <text x="50" y="187" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5">BUILDING · SHIPPING LIVE PRODUCTS</text>
+    <rect x="364" y="0" width="112" height="28" rx="14" fill="#1E2126" stroke="#31363E" stroke-width="1" />
+    <text x="420" y="18" text-anchor="middle" fill="#9BA8C2" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.1">ops &amp; data</text>
   </g>
 </svg>
