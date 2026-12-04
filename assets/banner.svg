@@ -1,42 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="ni / developedbyni">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="ni / developedbyni">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#11141a" />
-      <stop offset="100%" stop-color="#0d1117" />
+    <linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0e0f13" />
+      <stop offset="55%" stop-color="#121318" />
+      <stop offset="100%" stop-color="#0c0d11" />
     </linearGradient>
-    <linearGradient id="crimsonFade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#d9382c" stop-opacity="0.16" />
-      <stop offset="45%" stop-color="#d9382c" stop-opacity="0" />
-    </linearGradient>
+    <radialGradient id="crimsonMist" cx="16%" cy="20%" r="52%">
+      <stop offset="0%" stop-color="#a82626" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#a82626" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="slateMist" cx="86%" cy="84%" r="48%">
+      <stop offset="0%" stop-color="#354663" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#354663" stop-opacity="0" />
+    </radialGradient>
   </defs>
 
-  <!-- Crisp rectangular dark frame matching GitHub & for-the-badge geometry -->
-  <rect x="1" y="1" width="1198" height="198" rx="6" fill="url(#bg)" stroke="#30363d" stroke-width="2" />
-  <rect x="2" y="2" width="1196" height="196" rx="5" fill="url(#crimsonFade)" />
+  <!-- Smoked obsidian frame -->
+  <rect x="1" y="1" width="1198" height="238" rx="6" fill="url(#base)" stroke="#262932" stroke-width="1.5" />
+  <rect x="2" y="2" width="1196" height="236" rx="5" fill="url(#crimsonMist)" />
+  <rect x="2" y="2" width="1196" height="236" rx="5" fill="url(#slateMist)" />
 
-  <!-- Bold crimson left bar tying to Marshall Lee avatar & red badges -->
-  <rect x="2" y="2" width="10" height="196" fill="#d9382c" />
+  <!-- Subtle dark atmospheric contour lines (minimal depth, zero clutter) -->
+  <path d="M 2 182 Q 260 144 540 176 T 1198 152" fill="none" stroke="#ebe6dc" stroke-opacity="0.055" stroke-width="1.2" />
+  <path d="M 2 204 Q 320 170 640 198 T 1198 178" fill="none" stroke="#ebe6dc" stroke-opacity="0.04" stroke-width="1" />
+  <path d="M 2 222 Q 400 196 780 216 T 1198 202" fill="none" stroke="#b82e2e" stroke-opacity="0.08" stroke-width="1" />
 
-  <!-- Subtle architectural grid rule -->
-  <line x1="780" y1="24" x2="780" y2="176" stroke="#30363d" stroke-width="1" />
-
-  <!-- Main identity block -->
-  <text x="58" y="96" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="60" letter-spacing="-1">ni.</text>
-  <text x="150" y="94" fill="#8b949e" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="18" letter-spacing="0.6">@developedbyni</text>
-
-  <text x="58" y="142" fill="#c9d1d9" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="16" letter-spacing="0.4">web apps  /  python &amp; sql tools  /  small browser games</text>
-
-  <!-- Right-side sharp stack palette strip + location tag -->
-  <text x="822" y="64" fill="#8b949e" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12" letter-spacing="2">STACK PALETTE</text>
-  <g transform="translate(822, 82)">
-    <rect x="0"   y="0" width="56" height="14" fill="#3670A0" />
-    <rect x="64"  y="0" width="56" height="14" fill="#007ACC" />
-    <rect x="128" y="0" width="56" height="14" fill="#646CFF" />
-    <rect x="192" y="0" width="56" height="14" fill="#F38020" />
-    <rect x="256" y="0" width="56" height="14" fill="#217346" />
-    <rect x="0"   y="22" width="110" height="10" fill="#7AB55C" />
-    <rect x="118" y="22" width="90"  height="10" fill="#07405E" />
-    <rect x="216" y="22" width="96"  height="10" fill="#F05033" />
+  <!-- Inner hairline + minimal viewfinder corner ticks -->
+  <rect x="16" y="16" width="1168" height="208" rx="3" fill="none" stroke="#ebe6dc" stroke-opacity="0.07" stroke-width="1" />
+  <g stroke="#b82e2e" stroke-opacity="0.7" stroke-width="1.5" fill="none">
+    <path d="M 16 28 L 16 16 L 28 16" />
+    <path d="M 1172 16 L 1184 16 L 1184 28" />
+    <path d="M 16 212 L 16 224 L 28 224" />
+    <path d="M 1172 224 L 1184 224 L 1184 212" />
   </g>
-  <text x="822" y="152" fill="#6e7681" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12.5" letter-spacing="1.4">ROMANIA  ·  SHIPPING ON WORKERS</text>
+
+  <!-- Quiet corner stamps -->
+  <text x="38" y="44" fill="#6f7582" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="2.2">01 / DEVELOPEDBYNI</text>
+  <text x="1162" y="44" text-anchor="end" fill="#6f7582" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="2.2">ROMANIA</text>
+
+  <!-- Centered clean editorial-bold mark -->
+  <text x="600" y="128" text-anchor="middle" fill="#ede8de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="66" letter-spacing="-1.5">ni<tspan fill="#c43636">.</tspan></text>
+
+  <!-- Minimal hairline rule -->
+  <line x1="538" y1="148" x2="662" y2="148" stroke="#ebe6dc" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Quiet monospace descriptor -->
+  <text x="600" y="176" text-anchor="middle" fill="#9a9fa8" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="13.5" letter-spacing="2">web apps  ·  python &amp; sql  ·  small systems</text>
 </svg>

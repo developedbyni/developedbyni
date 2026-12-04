@@ -1,11 +1,11 @@
-<img src="./assets/banner.svg?v=2" alt="ni / developedbyni" width="100%" />
+<img src="./assets/banner.svg?v=3" alt="ni / developedbyni" width="100%" />
 
 <br />
 
 hey, i'm ni. i build web stuff, python automation, small browser games, and ops/data tools. most of my time goes into databases, process optimization, and shipping things you can open straight in a browser.
 
-[![XXYYZZ Games](https://img.shields.io/badge/xxyyzz_games-d9382c?style=for-the-badge&logo=cloudflareworkers&logoColor=white)](https://xxyyzzgamestudio.developedbyni.workers.dev)
-[![Bullwhip Sim](https://img.shields.io/badge/bullwhip_sim-2563eb?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://bullwhip.developedbyni.workers.dev)
+[![XXYYZZ Games](https://img.shields.io/badge/xxyyzz_games-16181e?style=for-the-badge&logo=cloudflareworkers&logoColor=c93b3b)](https://xxyyzzgamestudio.developedbyni.workers.dev)
+[![Bullwhip Sim](https://img.shields.io/badge/bullwhip_sim-16181e?style=for-the-badge&logo=chartdotjs&logoColor=c9d1d9)](https://bullwhip.developedbyni.workers.dev)
 
 ---
 
@@ -19,22 +19,22 @@ hey, i'm ni. i build web stuff, python automation, small browser games, and ops/
 
 ### tech stack
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI5IiByeT0iMyIvPjxwYXRoIGQ9Ik0zIDV2NmMwIDEuNjYgNC4wMyAzIDkgM3M5LTEuMzQgOS0zVjVjMCAxLjY2LTQuMDMgMy05IDNTMyA2LjY2IDMgNXptMCA4djZjMCAxLjY2IDQuMDMgMyA5IDNzOS0xLjM0IDktM3YtNmMwIDEuNjYtNC4wMyAzLTkgM3MtOS0xLjM0LTktM3oiLz48L3N2Zz4%3D)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xNCAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOGwtNi02em0tMSAyIDUgNWgtNVY0ek04LjIgMThsMi41LTMuOEw4LjQgMTAuN2gyLjFsMS40IDIuMyAxLjQtMi4zaDJsLTIuMyAzLjUgMi41IDMuOGgtMi4xbC0xLjUtMi41TDEwLjMgMThIOC4yeiIvPjwvc3ZnPg%3D%3D)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/python-16181e?style=for-the-badge&logo=python&logoColor=f0c94b)
+![SQL](https://img.shields.io/badge/sql-16181e?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzY4QTBEnCI+PGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjkiIHJ5PSIzIi8+PHBhdGggZD0iTTMgNXY2YzAgMS42NiA0LjAzIDMgOSAzczktMS4zNCA5LTNWNWMwIDEuNjYtNC4wMyAzLTkgM1MzIDYuNjYgMyA1em0wIDh2NmMwIDEuNjYgNC4wMyAzIDkgM3M5LTEuMzQgOS0zdi02YzAgMS42Ni00LjAzIDMtOSAzcy05LTEuMzQtOS0zeiIvPjwvc3ZnPg%3D%3D)
+![SQLite](https://img.shields.io/badge/sqlite-16181e?style=for-the-badge&logo=sqlite&logoColor=5aa9e6)
+![R](https://img.shields.io/badge/r-16181e?style=for-the-badge&logo=r&logoColor=5b8def)
+![TypeScript](https://img.shields.io/badge/typescript-16181e?style=for-the-badge&logo=typescript&logoColor=3178c6)
+![React](https://img.shields.io/badge/react-16181e?style=for-the-badge&logo=react&logoColor=61dafb)
+![Vite](https://img.shields.io/badge/vite-16181e?style=for-the-badge&logo=vite&logoColor=9b8cff)
+![Cloudflare Workers](https://img.shields.io/badge/cloudflare_workers-16181e?style=for-the-badge&logo=cloudflareworkers&logoColor=f38020)
+![Excel](https://img.shields.io/badge/excel-16181e?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM0QTg2NSI+PHBhdGggZD0iTTE0IDJINmEyIDIgMCAwIDAtMiAydjE2YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMlY4bC02LTZ6bS0xIDIgNSA1aC01VjR6TTguMiAxOGwyLjUtMy44TDguNCAxMC43aDIuMWwxLjQgMi4zIDEuNC0yLjNoMmwtMi4zIDMuNSAyLjUgMy44aC0yLjFsLTEuNS0yLjVMMTAuMyAxOEg4LjJ6Ii8+PC9zdmc%3D)
+![Shopify](https://img.shields.io/badge/shopify-16181e?style=for-the-badge&logo=shopify&logoColor=7ab55c)
+![Git](https://img.shields.io/badge/git-16181e?style=for-the-badge&logo=git&logoColor=f05033)
 
 ### certs & notes
 
-![BUS300 Operations Management](https://img.shields.io/badge/BUS300_Ops_Mgmt-98%25-217346?style=for-the-badge)
-![BUS206 Management Information Systems](https://img.shields.io/badge/BUS206_MIS-88%25-3670A0?style=for-the-badge)
-![Lean Six Sigma White Belt](https://img.shields.io/badge/Lean_Six_Sigma-White_Belt-646CFF?style=for-the-badge)
+![BUS300 Operations Management](https://img.shields.io/badge/BUS300_Ops_Mgmt-98%25-242832?style=for-the-badge&labelColor=14161b)
+![BUS206 Management Information Systems](https://img.shields.io/badge/BUS206_MIS-88%25-242832?style=for-the-badge&labelColor=14161b)
+![Lean Six Sigma White Belt](https://img.shields.io/badge/Lean_Six_Sigma-White_Belt-8f2828?style=for-the-badge&labelColor=14161b)
 
 <sub>saylor academy (36h / 57h) · msi, skillfront clsswb & cssc · background in python ticketing/moderation bots, community ops, and ecommerce storefronts</sub>
