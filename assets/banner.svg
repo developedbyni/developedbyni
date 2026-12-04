@@ -1,58 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ni / developedbyni">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="ni / developedbyni">
   <defs>
-    <linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141518" />
-      <stop offset="55%" stop-color="#18191D" />
-      <stop offset="100%" stop-color="#15171B" />
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11141a" />
+      <stop offset="100%" stop-color="#0d1117" />
     </linearGradient>
-    <radialGradient id="glow-left" cx="18%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#A7B99E" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#A7B99E" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="glow-right" cx="84%" cy="76%" r="50%">
-      <stop offset="0%" stop-color="#9BA8C2" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#9BA8C2" stop-opacity="0" />
-    </radialGradient>
-    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.9" fill="#E8E3D9" fill-opacity="0.11" />
-    </pattern>
+    <linearGradient id="crimsonFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d9382c" stop-opacity="0.16" />
+      <stop offset="45%" stop-color="#d9382c" stop-opacity="0" />
+    </linearGradient>
   </defs>
 
-  <!-- Soft outer frame -->
-  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="24" fill="url(#base)" stroke="#2A2C33" stroke-width="1.2" />
-  <rect x="1" y="1" width="1198" height="318" rx="23" fill="url(#glow-left)" />
-  <rect x="1" y="1" width="1198" height="318" rx="23" fill="url(#glow-right)" />
-  <rect x="16" y="16" width="1168" height="288" rx="16" fill="url(#dots)" stroke="#E8E3D9" stroke-opacity="0.09" stroke-width="1" />
+  <!-- Crisp rectangular dark frame matching GitHub & for-the-badge geometry -->
+  <rect x="1" y="1" width="1198" height="198" rx="6" fill="url(#bg)" stroke="#30363d" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="196" rx="5" fill="url(#crimsonFade)" />
 
-  <!-- Subtle editorial corner notes -->
-  <text x="54" y="54" fill="#8C8B87" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="2.2">ARCHIVE / 01</text>
-  <text x="1146" y="54" text-anchor="end" fill="#8C8B87" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" letter-spacing="2.2">@DEVELOPEDBYNI</text>
+  <!-- Bold crimson left bar tying to Marshall Lee avatar & red badges -->
+  <rect x="2" y="2" width="10" height="196" fill="#d9382c" />
 
-  <!-- Delicate 4-point sparkle accents -->
-  <path d="M 188 124 Q 188 134 198 134 Q 188 134 188 144 Q 188 134 178 134 Q 188 134 188 124 Z" fill="#E8E3D9" fill-opacity="0.55" />
-  <path d="M 1018 170 Q 1018 178 1026 178 Q 1018 178 1018 186 Q 1018 178 1010 178 Q 1018 178 1018 170 Z" fill="#A7B99E" fill-opacity="0.65" />
-  <circle cx="212" cy="146" r="2" fill="#9BA8C2" fill-opacity="0.55" />
-  <circle cx="994" cy="162" r="2" fill="#E8E3D9" fill-opacity="0.35" />
+  <!-- Subtle architectural grid rule -->
+  <line x1="780" y1="24" x2="780" y2="176" stroke="#30363d" stroke-width="1" />
 
-  <!-- Center soft editorial typography -->
-  <text x="600" y="148" text-anchor="middle" fill="#EFEBE2" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="66" letter-spacing="1.5">ni.</text>
-  <text x="600" y="190" text-anchor="middle" fill="#A8A7A3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" letter-spacing="1.8">web apps  ·  python &amp; sql  ·  small systems</text>
+  <!-- Main identity block -->
+  <text x="58" y="96" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="60" letter-spacing="-1">ni.</text>
+  <text x="150" y="94" fill="#8b949e" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="18" letter-spacing="0.6">@developedbyni</text>
 
-  <!-- Minimal soft hairline divider -->
-  <line x1="510" y1="218" x2="690" y2="218" stroke="#E8E3D9" stroke-opacity="0.16" stroke-width="1" />
+  <text x="58" y="142" fill="#c9d1d9" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="16" letter-spacing="0.4">web apps  /  python &amp; sql tools  /  small browser games</text>
 
-  <!-- Minimal tag pills -->
-  <g transform="translate(362, 236)">
-    <rect x="0" y="0" width="108" height="28" rx="14" fill="#1E2126" stroke="#31363E" stroke-width="1" />
-    <text x="54" y="18" text-anchor="middle" fill="#D8D4CB" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.1">python</text>
-
-    <rect x="122" y="0" width="90" height="28" rx="14" fill="#1E2126" stroke="#31363E" stroke-width="1" />
-    <text x="167" y="18" text-anchor="middle" fill="#D8D4CB" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.1">sql</text>
-
-    <rect x="226" y="0" width="124" height="28" rx="14" fill="#1E2126" stroke="#31363E" stroke-width="1" />
-    <text x="288" y="18" text-anchor="middle" fill="#A7B99E" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.1">typescript</text>
-
-    <rect x="364" y="0" width="112" height="28" rx="14" fill="#1E2126" stroke="#31363E" stroke-width="1" />
-    <text x="420" y="18" text-anchor="middle" fill="#9BA8C2" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1.1">ops &amp; data</text>
+  <!-- Right-side sharp stack palette strip + location tag -->
+  <text x="822" y="64" fill="#8b949e" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12" letter-spacing="2">STACK PALETTE</text>
+  <g transform="translate(822, 82)">
+    <rect x="0"   y="0" width="56" height="14" fill="#3670A0" />
+    <rect x="64"  y="0" width="56" height="14" fill="#007ACC" />
+    <rect x="128" y="0" width="56" height="14" fill="#646CFF" />
+    <rect x="192" y="0" width="56" height="14" fill="#F38020" />
+    <rect x="256" y="0" width="56" height="14" fill="#217346" />
+    <rect x="0"   y="22" width="110" height="10" fill="#7AB55C" />
+    <rect x="118" y="22" width="90"  height="10" fill="#07405E" />
+    <rect x="216" y="22" width="96"  height="10" fill="#F05033" />
   </g>
+  <text x="822" y="152" fill="#6e7681" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12.5" letter-spacing="1.4">ROMANIA  ·  SHIPPING ON WORKERS</text>
 </svg>
