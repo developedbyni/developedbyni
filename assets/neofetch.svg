@@ -2,12 +2,21 @@
   <defs>
     <style>
       .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
-      .blk { fill: #e6edf3; }
-      .shd { fill: #c93b3b; }
       .key { fill: #d94c4c; font-weight: 700; }
       .val { fill: #d8dee9; }
       .dim { fill: #7d8590; }
     </style>
+    <g id="ni-glyphs">
+      <!-- N (symmetric 8x5 terminal block matrix, cw=13 ch=21) -->
+      <rect x="0"   y="0"  width="26" height="105" />
+      <rect x="26"  y="0"  width="13" height="42" />
+      <rect x="39"  y="21" width="13" height="42" />
+      <rect x="52"  y="42" width="13" height="42" />
+      <rect x="65"  y="63" width="13" height="42" />
+      <rect x="78"  y="0"  width="26" height="105" />
+      <!-- I -->
+      <rect x="130" y="0"  width="26" height="105" />
+    </g>
   </defs>
 
   <!-- Terminal window shell (blends cleanly with GitHub Dark #0d1117) -->
@@ -23,20 +32,20 @@
   <text x="430" y="21" text-anchor="middle" class="mono dim" font-size="11.5" letter-spacing="0.4">ni@romania: ~ (zsh)</text>
 
   <!-- Shell prompt -->
-  <text x="26" y="60" class="mono" font-size="13">
+  <text x="28" y="60" class="mono" font-size="13">
     <tspan fill="#c93b3b">~</tspan>
     <tspan fill="#7d8590"> $ </tspan>
     <tspan fill="#e6edf3">neofetch</tspan>
   </text>
 
-  <!-- Left column: crisp 2-tone ANSI Shadow ASCII art for "NI." -->
-  <g class="mono" font-size="18.5" font-weight="700" xml:space="preserve">
-    <text x="28" y="102"><tspan class="blk">███</tspan><tspan class="shd">╗   </tspan><tspan class="blk">██</tspan><tspan class="shd">╗ </tspan><tspan class="blk">██</tspan><tspan class="shd">╗</tspan></text>
-    <text x="28" y="124"><tspan class="blk">████</tspan><tspan class="shd">╗  </tspan><tspan class="blk">██</tspan><tspan class="shd">║ </tspan><tspan class="blk">██</tspan><tspan class="shd">║</tspan></text>
-    <text x="28" y="146"><tspan class="blk">██</tspan><tspan class="shd">╔</tspan><tspan class="blk">██</tspan><tspan class="shd">╗ </tspan><tspan class="blk">██</tspan><tspan class="shd">║ </tspan><tspan class="blk">██</tspan><tspan class="shd">║</tspan></text>
-    <text x="28" y="168"><tspan class="blk">██</tspan><tspan class="shd">║╚</tspan><tspan class="blk">██</tspan><tspan class="shd">╗</tspan><tspan class="blk">██</tspan><tspan class="shd">║ </tspan><tspan class="blk">██</tspan><tspan class="shd">║</tspan></text>
-    <text x="28" y="190"><tspan class="blk">██</tspan><tspan class="shd">║ ╚</tspan><tspan class="blk">████</tspan><tspan class="shd">║ </tspan><tspan class="blk">██</tspan><tspan class="shd">║ </tspan><tspan class="shd">██╗</tspan></text>
-    <text x="28" y="212"><tspan class="shd">╚═╝  ╚═══╝ ╚═╝ ╚═╝</tspan></text>
+  <!-- Left column: pixel-sharp 2-tone ANSI Shadow block logo for "NI." -->
+  <g transform="translate(30, 94)">
+    <!-- Crimson drop shadow -->
+    <use href="#ni-glyphs" x="5" y="5" fill="#b83232" />
+    <rect x="179" y="89" width="22" height="21" fill="#5e1b1b" />
+    <!-- Crisp foreground blocks -->
+    <use href="#ni-glyphs" x="0" y="0" fill="#e6edf3" />
+    <rect x="174" y="84" width="22" height="21" fill="#c93b3b" />
   </g>
   <text x="28" y="244" class="mono dim" font-size="11.5" letter-spacing="0.8">xxyyzz // ops &amp; dev</text>
 
