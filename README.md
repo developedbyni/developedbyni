@@ -1,4 +1,4 @@
-<img src="./assets/neofetch.svg?v=2" alt="ni@developedbyni neofetch" width="100%" />
+<img src="./assets/terminal.svg" alt="ni@developedbyni neofetch" width="100%" />
 
 <br />
 
