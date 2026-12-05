@@ -15,5 +15,5 @@
 ![R](https://img.shields.io/badge/r-16181e?style=for-the-badge&logo=r&logoColor=5b8def)
 ![TypeScript](https://img.shields.io/badge/typescript-16181e?style=for-the-badge&logo=typescript&logoColor=3178c6)
 ![React](https://img.shields.io/badge/react-16181e?style=for-the-badge&logo=react&logoColor=61dafb)
-![Excel](https://img.shields.io/badge/excel-16181e?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM0QTg2NSI%2BPGBhdGggZD0iTTE0IDJINmEyIDIgMCAwIDAtMiAydjE2YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMlY4bC02LTZ6bS0xIDIgNSA1aC01VjR6TTguMiAxOGwyLjUtMy44TDguNCAxMC43aDIuMWwxLjQgMi4zIDEuNC0yLjNoMmwtMi4zIDMuNSAyLjUgMy44aC0yLjFsLTEuNS0yLjVMMTAuMyAxOEg4LjJ6Ii8%2BPC9zdmc%2B)
+![Excel](https://img.shields.io/badge/excel-16181e?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM0QTg2NSI%2BPHBhdGggZD0iTTE0IDJINmEyIDIgMCAwIDAtMiAydjE2YTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDItMlY4bC02LTZ6bS0xIDIgNSA1aC01VjR6TTguMiAxOGwyLjUtMy44TDguNCAxMC43aDIuMWwxLjQgMi4zIDEuNC0yLjNoMmwtMi4zIDMuNSAyLjUgMy44aC0yLjFsLTEuNS0yLjVMMTAuMyAxOEg4LjJ6Ii8%2BPC9zdmc%2B)
 ![Shopify](https://img.shields.io/badge/shopify-16181e?style=for-the-badge&logo=shopify&logoColor=7ab55c)
